@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hayden Zammit</title>
+<meta name="description" content="Hayden Zammit, physicist working in statistics, machine learning and simulation.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>try{const t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch{}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Schibsted+Grotesk:wght@500;700&display=swap">
+<style>
+:root{--field:#0d1f2d;--on:#fae1df;--muted:#b0b5c0;--btn:#e4c3ad;--btnink:#0d1f2d;--slide:#e4c3ad;--bg:light-dark(#fff,#081520);--ink:light-dark(#0d1f2d,#fae1df);--soft:light-dark(#546a7b,#a7acb9);--rule:light-dark(#d5d8de,#2b4152);--accent:light-dark(#546a7b,#e4c3ad);--tint:light-dark(#fae1df,#132a3b)}
+:root{color-scheme:light dark;--head:"Schibsted Grotesk",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Literata,Georgia,serif;overflow-x:clip}
+.in{max-width:1160px;margin:auto;padding-inline:max(5vw,18px)}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,38px)}h3{font-size:20px}
+p{margin:0 0 1em;max-width:66ch}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.part{padding-block:clamp(44px,6vw,80px)}
+.part+.part .in{position:relative}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:24px 48px}
+@media(max-width:760px){.split{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--field);color:var(--on)}
+.top a{color:inherit}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding-block:14px;font:500 16px var(--head)}
+nav a{text-decoration:none;min-height:44px;display:flex;align-items:center}
+nav a:hover{text-decoration:underline}
+#theme{margin-left:auto;width:44px;height:44px;padding:0;display:flex;align-items:center;justify-content:flex-end;color:inherit;background:none;border:0;cursor:pointer}
+#theme svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#theme .sun,#theme.dark .moon{display:none}#theme.dark .sun{display:block}
+@media(max-width:600px){nav{gap:0 12px;font-size:15px}}
+@media(max-width:380px){nav{gap:0 10px;font-size:14px}#theme{width:32px}}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) clamp(180px,18vw,225px);gap:24px clamp(32px,6vw,88px);align-items:center;padding-block:clamp(10px,1.8vw,24px) clamp(20px,2vw,28px)}
+.top{position:relative}
+#art{display:block;width:100%;height:clamp(130px,15vw,200px)}
+h1{font-size:clamp(32px,3.8vw,44px);letter-spacing:-.015em;margin-bottom:14px}
+.lead{text-wrap:pretty;font-size:clamp(19px,2.1vw,23px);line-height:1.45;margin:0;max-width:34em}
+.who{margin:16px 0 24px}
+.photo{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;position:relative;overflow:hidden;background:#20384a;color:var(--muted)}
+.photo svg{position:absolute;inset:0;width:100%;height:100%;fill:#3b5466}
+.photo span{position:absolute;inset:auto 0 10px;text-align:center;font:500 14px var(--head);color:var(--on)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;font:500 16px var(--head)}
+.btn{min-height:46px;padding:8px 18px;display:inline-flex;align-items:center;border-radius:4px;text-decoration:none;border:1.5px solid var(--btn)}
+.top .btn.main{background:var(--btn);color:var(--btnink)}
+@media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr)}.hero{padding-bottom:44px}.id{order:-1}.photo{width:132px}#art{position:absolute;left:166px;top:82px;width:calc(100% - 166px);height:165px}.photo span{font-size:13px;bottom:6px}}
+</style>
+<header class="top">
+  <nav class="in" aria-label="Main">
+    <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+    <button id="theme" type="button"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+  </nav>
+  <div class="in hero">
+    <div>
+      <h1>Hayden Zammit</h1>
+      <p class="lead">I'm a physicist who works with statistics, machine learning and simulation. I find patterns in noisy data, and check carefully how far each result can be trusted.</p>
+      <p class="who">Based in Malta, where I'm a PhD student in physics at the University of Malta.</p>
+      <div class="btns">
+        <a class="btn main" href="#contact">Get in touch</a>
+        <a class="btn" href="Hayden_Zammit_CV.pdf" download>Download CV</a>
+      </div>
+    </div>
+    <div class="id">
+    <img class="photo" src="photo.jpg" alt="Hayden Zammit">
+    </div>
+  </div>
+  <canvas id="art" aria-hidden="true"></canvas>
+</header>
+
+<main>
+<style>
+.proj{display:grid;gap:clamp(40px,5vw,60px)}
+.proj article{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px 44px;align-items:start}
+.proj h3{font-size:24px;margin-bottom:10px}
+.proj p{margin:0 0 .8em}.proj article>div>p:last-child{margin:0}
+.proj .used{color:var(--soft);font-size:16px}
+.side{border-top:3px solid var(--accent);padding-top:12px}
+.side b{display:block;font:700 34px/1.15 var(--head);color:var(--accent)}
+.side p{font-size:16px;line-height:1.45}
+.bar{font:500 15px var(--head);margin-top:12px}
+.bar i{display:block;height:16px;margin-top:4px;background:var(--rule)}
+.bar.now i{background:var(--accent)}
+.wh{margin-top:14px;font:500 14px/1 var(--head)}
+.wh div{display:grid;grid-template-columns:9.6em minmax(0,1fr);align-items:center}
+.wh i{position:relative;height:27px;background:linear-gradient(90deg,transparent 62.5%,var(--band) 62.5% 88.5%,transparent 88.5%)}
+.wh u,.wh s{position:absolute;top:50%;background:var(--dot)}
+.wh u{height:2px;margin-top:-1px}.wh s{width:10px;height:10px;margin:-5px;border-radius:50%}
+.wh{--dot:light-dark(#8890a0,#8d95a6);--band:light-dark(#f1dfd2,#3a3a40)}
+.wh .ref{--dot:light-dark(#a8714c,#e4c3ad)}
+.wh .best{--dot:var(--ink);font-weight:700}
+.wh .ax i{height:22px;background:none;border-top:1px solid var(--rule)}
+.wh em{position:absolute;top:7px;transform:translateX(-50%);font-style:normal;color:var(--soft)}
+.side .unit{margin:4px 0 0;color:var(--soft);font-size:14px}
+.sim{margin:0;background:var(--field);color:var(--on);border-radius:4px;overflow:hidden;padding-bottom:16px}
+.sim canvas{display:block;width:100%;height:210px;background:var(--field)}
+.sim label,.sim input,.sim figcaption{display:block;margin-inline:16px}
+.sim label{font:500 16px var(--head);margin-top:14px}
+.sim input{width:calc(100% - 32px);height:44px;accent-color:var(--slide);cursor:pointer}
+.sim figcaption{font-size:15px;line-height:1.5}
+.fid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));font-family:var(--head);padding-top:10px}
+.fid div{text-align:center}
+.fid b{display:block;font-size:20px;line-height:1.2}
+.fid span{font-size:14px;color:var(--muted)}
+.fid .low b{color:var(--muted);text-decoration:line-through;text-decoration-thickness:2px}
+@media(max-width:760px){.proj article{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="part" id="projects"><div class="in">
+  <h2 style="margin-bottom:36px">Projects</h2>
+  <div class="proj">
+    <article>
+      <div>
+        <h3>Teaching a neural network to read a channel's history</h3>
+        <p>Can you tell how many times a quantum channel has been used just by looking at what goes in and what comes out? I trained neural networks to pick the right answer out of five, and the best approach is right about 95% of the time.</p>
+        <p>The gain came from the inputs, not a bigger network. A symmetry in the physics showed that some of the data carried no information, so we removed it. I checked the result over thousands of separate training runs.</p>
+        <p class="used">Python, TensorFlow, Keras, scikit-learn. <a href="https://arxiv.org/abs/2610.38844">Read the paper</a></p>
+      </div>
+      <div class="side">
+        <b>A quarter of the data</b>
+        <p>Training examples needed to reach 90% accuracy</p>
+        <div class="bar">All inputs: 24,000<i style="width:100%"></i></div>
+        <div class="bar now">Reduced inputs: 6,000<i style="width:25%"></i></div>
+      </div>
+    </article>
+    <article>
+      <div>
+        <h3>Finding the limits of a channel that is never reset</h3>
+        <p>Resetting a quantum channel after every message costs time and energy. We worked out how much quality you lose by skipping the reset, and how small timing errors add up from one use to the next.</p>
+        <p>An exact formula replaced a calculation that would otherwise grow out of reach, which let us study chains up to 7,500 sites long. The simulation here uses the same model: move the slider to see the errors build up.</p>
+        <p class="used">Python, Mathematica, mathematical modelling, numerical simulation. <a href="https://doi.org/10.1088/1751-8121/ae85ea">Read the paper</a></p>
+      </div>
+      <figure class="sim">
+        <canvas id="chain" role="img" aria-label="Simulation of four messages sent one after another along the same quantum channel. With a read-out delay, faint traces of earlier messages remain in the channel."></canvas>
+        <div class="fid" id="fid"></div>
+        <label for="delay">Read-out delay: <output id="dv" for="delay">5%</output></label>
+        <input id="delay" type="range" min="0" max="10" step="0.5" value="5">
+        <figcaption>Live simulation of four messages sent down one channel, top to bottom, with how faithfully each arrives. Read out late, each leaves a trace that the next runs into. Crossed out means a non-quantum channel could do as well.</figcaption>
+      </figure>
+    </article>
+    <article>
+      <div>
+        <h3>Testing models of the universe against data</h3>
+        <p>For my master's I tested five theories that extend the standard model of cosmology against real observations: supernovae, galaxy surveys and the cosmic microwave background. That meant running large statistical fits and modifying CLASS, an established physics code written in C. When its built-in solver kept failing, I replaced it with a more robust one.</p>
+        <p>The question was whether any of them could explain why two ways of measuring the universe's expansion disagree. Only one narrowed the gap, and only slightly. It was also the worst fit overall once I allowed for its extra complexity, so the standard model held up.</p>
+        <p class="used">Python, C, Bayesian inference, MCMC</p>
+      </div>
+      <div class="side">
+        <b>1 model in 5 helped</b>
+        <p>How fast the universe is expanding, as estimated with each model. The shaded band is the direct measurement they would need to match.</p>
+        <!-- Numbers: dissertation tables 4.3, 4.6, 4.9, 4.12, 4.16 and A.3 (PR4+BAO+SN means), SH0ES 73.04 +/- 1.04 -->
+        <div class="wh" role="img" aria-label="Expansion rate in kilometres per second per megaparsec. Direct measurement 73.0. Standard model 68.4, exponential 68.0, inverse power law 68.0, L-model 68.0, oscillatory tracker 68.2, Albrecht-Skordis 68.8, which is the closest.">
+          <div class="ref"><span>Measured directly</span><i><u style="left:62.5%;width:26.0%"></u><s style="left:75.5%"></s></i></div>
+          <div class=""><span>Standard model</span><i><u style="left:12.12%;width:10.62%"></u><s style="left:17.5%"></s></i></div>
+          <div class=""><span>Exponential</span><i><u style="left:6.87%;width:13.75%"></u><s style="left:12.75%"></s></i></div>
+          <div class=""><span>Inverse power law</span><i><u style="left:6.5%;width:14.0%"></u><s style="left:12.63%"></s></i></div>
+          <div class=""><span>L-model</span><i><u style="left:5.5%;width:13.87%"></u><s style="left:12.25%"></s></i></div>
+          <div class=""><span>Oscillatory tracker</span><i><u style="left:8.62%;width:13.62%"></u><s style="left:14.5%"></s></i></div>
+          <div class="best"><span>Albrecht-Skordis</span><i><u style="left:15.75%;width:11.62%"></u><s style="left:21.88%"></s></i></div>
+          <div class="ax"><span></span><i><em style="left:12.5%">68</em><em style="left:37.5%">70</em><em style="left:62.5%">72</em><em style="left:87.5%">74</em></i></div>
+        </div>
+        <p class="unit">Kilometres per second per megaparsec, with 68% ranges</p>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.skills{background:var(--tint)}
+.skills .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px 40px}
+.skills h3{margin-bottom:6px}.skills p{margin:0;font-size:16px}
+</style>
+<section class="part skills" id="skills"><div class="in split">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div><h3>Statistics</h3><p>Bayesian inference, MCMC, model comparison, and measuring uncertainty.</p></div>
+    <div><h3>Machine learning</h3><p>TensorFlow, Keras and scikit-learn. Designing inputs, training networks, and testing how reliable the results are.</p></div>
+    <div><h3>Programming</h3><p>Python (NumPy, pandas), C and Mathematica.</p></div>
+    <div><h3>Tools</h3><p>Linux, Slurm computing clusters and LaTeX. I use Claude Code to write code, which I direct, review and test.</p></div>
+    <div><h3>Modelling</h3><p>Turning a physical problem into equations, then into a simulation you can check.</p></div>
+    <div><h3>Communication</h3><p>Papers with physicists and engineers, and explaining technical work to people outside the field.</p></div>
+  </div>
+</div></section>
+
+<style>
+.bg dl{margin:0;display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:26px 24px}
+.bg dt{font:500 16px/1.6 var(--head);color:var(--accent)}
+.bg dd{margin:0}.bg dd p{margin:4px 0 0;color:var(--soft);font-size:16px}
+@media(max-width:520px){.bg dl{grid-template-columns:minmax(0,1fr);gap:2px}.bg dd{margin-bottom:20px}}
+</style>
+<section class="part bg" id="experience"><div class="in split">
+  <h2>Experience and education</h2>
+  <dl>
+    <dt>2025 to present</dt><dd><h3>PhD in Physics</h3><p>University of Malta. How memory builds up in quantum channels.</p></dd>
+    <dt>2025 to 2026</dt><dd><h3>Research Support Officer II</h3><p>University of Malta. Researcher on ATTESTER, a project across the physics and computer engineering departments on the efficiency of quantum communication, funded by Xjenza Malta and the Malta Digital Innovation Authority. <a href="https://www.um.edu.mt/newspoint/learn/2026/attesterprojectshedsnewlightonthelimitsofquantumcommunication.html">Project summary</a></p></dd>
+    <dt>2023 to 2024</dt><dd><h3>MSc by Research in Space Sciences and Astronomy</h3><p>University of Malta. Summa cum laude.</p></dd>
+    <dt>2019 to 2023</dt><dd><h3>BSc (Hons) in Mathematics and Physics</h3><p>University of Malta. Upper second class honours.</p></dd>
+  </dl>
+</div></section>
+
+<style>
+.pubs .in{border-top:0}
+.pubs ul{list-style:none;margin:0;padding:0}
+.pubs li{padding-block:14px;border-top:1px solid var(--rule);font-size:16px}
+.pubs li:first-child{border:0;padding-top:4px}
+.pubs h3{font-size:17px;margin-bottom:3px}
+.part.pubs{padding-top:0}
+</style>
+<section class="part pubs" id="publications"><div class="in split">
+  <h2>Publications</h2>
+  <ul>
+    <li><h3>Inferring the Number of Quantum State Transfers with Neural Networks</h3>First author. Preprint, 2026. <a href="https://arxiv.org/abs/2610.38844">arXiv:2610.38844</a></li>
+    <li><h3>Memory-Induced Limits on Entanglement Distribution</h3>Second author. Preprint, 2026. <a href="https://arxiv.org/abs/2610.38817">arXiv:2610.38817</a></li>
+    <li><h3>Memory effects in repeated uses of quantum channels</h3>First author. <a href="https://doi.org/10.1088/1751-8121/ae85ea"><i>Journal of Physics A</i> 59, 295305 (2026)</a></li>
+    <li><h3>The CosmoVerse White Paper</h3>Contributor, with the CosmoVerse Network. <a href="https://doi.org/10.1016/j.dark.2025.101965"><i>Physics of the Dark Universe</i> 49, 101965 (2025)</a></li>
+  </ul>
+</div></section>
+</main>
+
+<style>
+.end{background:var(--field);color:var(--on)}
+.end a{color:inherit}
+.mail{font:700 clamp(21px,4vw,38px)/1.2 var(--head);overflow-wrap:anywhere}
+.end small{display:block;margin-top:44px;font-size:15px;color:var(--muted)}
+</style>
+<footer class="end part" id="contact"><div class="in">
+  <h2 style="margin-bottom:14px">Contact</h2>
+  <p>To talk about a role or a project, email me.</p>
+  <a class="mail" href="mailto:hayden.tttr@gmail.com">hayden.tttr@gmail.com</a>
+  <small>Malta</small>
+</div></footer>
+
+<script>
+{
+// Exact free-fermion simulation of an XX chain with couplings sqrt(i(N-i)),
+// the model in arXiv:2511.05661. C is the correlation matrix of the chain.
+const N=24,S=56,USES=4,$=i=>document.getElementById(i),cv=$('chain'),range=$('delay');
+const mul=(A,B)=>{const R=new Float64Array(N*N);for(let i=0;i<N;i++)for(let k=0;k<N;k++){const a=A[i*N+k];if(a)for(let j=0;j<N;j++)R[i*N+j]+=a*B[k*N+j]}return R};
+const flip=A=>{const R=new Float64Array(N*N);for(let i=0;i<N;i++)for(let j=0;j<N;j++)R[j*N+i]=A[i*N+j];return R};
+function evolve(t){
+  const A=new Float64Array(N*N);
+  for(let i=1;i<N;i++){const h=Math.sqrt(i*(N-i))*t/64;A[(i-1)*N+i]=h;A[i*N+i-1]=-h}
+  let R=new Float64Array(N*N);for(let i=0;i<N;i++)R[i*N+i]=1;
+  let P=R.slice();
+  for(let k=1;k<14;k++){P=mul(P,A).map(x=>x/k);R=R.map((x,i)=>x+P[i])}
+  for(let k=0;k<6;k++)R=mul(R,R);
+  return R;
+}
+function det(M){
+  M=M.slice();let d=1;
+  for(let c=0;c<N;c++){
+    let p=c;for(let r=c;r<N;r++)if(Math.abs(M[r*N+c])>Math.abs(M[p*N+c]))p=r;
+    if(Math.abs(M[p*N+c])<1e-14)return 0;
+    if(p!==c)for(let j=0;j<N;j++){const x=M[p*N+j];M[p*N+j]=M[c*N+j];M[c*N+j]=x}
+    d*=M[c*N+c];
+    for(let r=c+1;r<N;r++){const f=M[r*N+c]/M[c*N+c];for(let j=c;j<N;j++)M[r*N+j]-=f*M[c*N+j]}
+  }
+  return Math.abs(d);
+}
+function simulate(delay){
+  const O=evolve(Math.PI/2*(1+delay)/S),Ot=flip(O),occ=[],fid=[];
+  let full=O;for(let k=1;k<S;k++)full=mul(full,O);
+  const f=Math.abs(full[(N-1)*N]);
+  let C=new Float64Array(N*N);
+  for(let u=0;u<USES;u++){
+    for(let j=0;j<N;j++)C[j]=C[j*N]=C[(N-1)*N+j]=C[j*N+N-1]=0;   // swap in a new sender and receiver
+    const par=det(C.map((x,i)=>(i%(N+1)?0:1)-x));                 // previous inputs averaged over all states
+    fid.push(.5+(2*f*par+f*f)/6);
+    C[0]=1;
+    for(let k=0;k<S;k++){for(let i=0;i<N;i++)occ.push(C[i*N+i]);C=mul(mul(O,C),Ot)}
+  }
+  return{occ,fid};
+}
+const hex=(...a)=>a.map(([p,h])=>[p,[1,3,5].map(i=>parseInt(h.slice(i,i+2),16))]);
+const stops=hex([0,'#0d1f2d'],[.12,'#2c4152'],[.38,'#546a7b'],[.72,'#e4c3ad'],[1,'#fae1df']);
+const colour=v=>{v=Math.min(1,Math.max(0,v))**.55;let k=1;while(v>stops[k][0]&&k<4)k++;const[a,p]=stops[k-1],[b,q]=stops[k],t=(v-a)/(b-a);return p.map((x,i)=>x+(q[i]-x)*t)};
+let now;
+function draw(){
+  const w=cv.clientWidth,h=cv.clientHeight,r=Math.min(2,devicePixelRatio||1);if(!w)return;
+  cv.width=w*r;cv.height=h*r;
+  const T=USES*S,small=document.createElement('canvas');small.width=T;small.height=N;
+  const sc=small.getContext('2d'),im=sc.createImageData(T,N);
+  for(let t=0;t<T;t++)for(let i=0;i<N;i++){const c=colour(now.occ[t*N+i]),o=(i*T+t)*4;im.data.set([c[0],c[1],c[2],255],o)}
+  sc.putImageData(im,0,0);
+  const g=cv.getContext('2d'),row=cv.height/N,col=cv.width/USES,gap=Math.max(1,Math.round(row*.16));
+  for(let u=0;u<USES;u++)for(let i=0;i<N;i++)g.drawImage(small,u*S+.5,i,S-1,1,u*col+(u?r:0),Math.round(i*row),col-(u?r:0)*2,Math.round((i+1)*row)-Math.round(i*row)-gap);
+}
+function update(){
+  const d=+range.value;$('dv').textContent=d+'%';now=simulate(d/100);
+  $('fid').innerHTML=now.fid.map((x,i)=>`<div class="${x<2/3?'low':''}"><b>${x>.9995?'100':(x*100).toFixed(1)}%</b><span>No. ${i+1}</span></div>`).join('');
+  draw();
+}
+range.addEventListener('input',update);
+const ro=new ResizeObserver(()=>now&&draw());ro.observe(cv);
+update();
+}
+{
+// Banner: made-up noisy points, with a curve and uncertainty band really fitted to them
+const art=document.getElementById('art');
+const shape=x=>.72-.42*x-.1*Math.sin(4*Math.PI*x);                // 0 is the top of the banner, 1 the bottom
+let seed;const rnd=()=>{seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const noise=()=>Math.sqrt(-2*Math.log(1-rnd()))*Math.cos(2*Math.PI*rnd());
+function paint(){
+  const w=art.clientWidth,h=art.clientHeight,d=Math.min(2,devicePixelRatio||1);if(!w)return;
+  art.width=w*d;art.height=h*d;const g=art.getContext('2d');g.scale(d,d);seed=11;
+  const n=Math.round(Math.min(420,w/2.6)),width=Math.max(.028,11/w),pts=[],fit=[];
+  for(let i=0;i<n;i++){const x=(i+rnd())/n;pts.push([x,shape(x)+.12*noise()])}
+  for(let k=0;k<=160;k++){                                        // weighted local average, with twice its standard error
+    const x=k/160;let a=0,b=0,c=0,q=0;
+    for(const[u,v]of pts){const e=Math.exp(-(((u-x)/width)**2)/2);a+=e;b+=e*v;c+=e*v*v;q+=e*e}
+    const m=b/a;fit.push([x*w,m*h,2*Math.sqrt(Math.max(0,c/a-m*m)*q)/a*h]);
+  }
+  g.fillStyle='#75899a';for(const[x,y]of pts){g.beginPath();g.arc(x*w,y*h,2.2,0,7);g.fill()}
+  g.beginPath();fit.forEach(([x,y,e])=>g.lineTo(x,y-e));fit.slice().reverse().forEach(([x,y,e])=>g.lineTo(x,y+e));g.fillStyle='rgba(228,195,173,.28)';g.fill();
+  g.beginPath();fit.forEach(([x,y])=>g.lineTo(x,y));g.lineWidth=3;g.strokeStyle='#e4c3ad';g.stroke();
+}
+const watch=new ResizeObserver(paint);watch.observe(art);
+}
+{
+// Dark mode switch: follows the visitor's device until they choose, then remembers it
+const root=document.documentElement,btn=document.getElementById('theme'),sys=matchMedia('(prefers-color-scheme:dark)');
+const dark=()=>root.dataset.theme?root.dataset.theme==='dark':sys.matches;
+const show=()=>{const d=dark(),t=d?'Switch to light mode':'Switch to dark mode';btn.classList.toggle('dark',d);btn.setAttribute('aria-label',t);btn.title=t};
+btn.addEventListener('click',()=>{const t=dark()?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('theme',t)}catch{}});
+new MutationObserver(show).observe(root,{attributeFilter:['data-theme']});
+sys.addEventListener('change',show);
+show();
+}
+</script>
+</body>
+</html>
